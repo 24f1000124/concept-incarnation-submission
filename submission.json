@@ -1,0 +1,6 @@
+{
+  "prompt": "A photorealistic scene of a master tailor's workshop. On a dress mannequin stands an extremely over-tailored suit — it has been so precisely fitted to one specific body that it has bizarre contours, bumps, asymmetric adjustments, extra darts and seams that follow every tiny imperfection of the original wearer's body. The suit looks absurdly specific and unwearable by anyone else. Beside it on another mannequin is a simple, well-cut classic suit that would fit many body types gracefully. The over-tailored suit has pins, chalk marks, and dozens of alteration notes pinned to it. The workshop has warm natural light from a side window, wooden floors, fabric rolls, measuring tapes. Shot in the style of a high-end editorial photograph, shallow depth of field, warm tones. No text, no labels, no annotations, no diagrams. Physically plausible real-world scene. 8K quality.",
+  "model": "Google Imagen (Gemini image generation)",
+  "concept": "overfitting",
+  "metaphor": "An over-tailored suit fits one body perfectly but is unwearable by anyone else, just as an overfit model memorizes training data but fails to generalize."
+}
